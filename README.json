@@ -285,8 +285,8 @@
                     "id": 488980237,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-24T09:11:57Z",
-                    "open_issues": 29,
+                    "last_commit": "2026-12-01T13:28:26Z",
+                    "open_issues": 26,
                     "owner": "academic-innovation",
                     "repo": "django-lti",
                     "stars": 26,
@@ -776,8 +776,8 @@
                 "id": 483393139,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-09-28T15:30:04Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-01T01:07:25Z",
+                "open_issues": 7,
                 "owner": "atomicjolt",
                 "repo": "atomic_lti",
                 "stars": 6,
@@ -795,7 +795,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:22:11.715Z",
+    "last_updated": "2026-12-01T18:59:00.033Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome resources for learning and developing tools according to the Learning Tools Interoperability (LTI ©) standard created by the 1EdTech Consortium.",
